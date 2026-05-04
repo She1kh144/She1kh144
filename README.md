@@ -1,16 +1,21 @@
-## Hi there 👋
+# Привет, я Парвиз 👋
 
-<!--
-**She1kh144/She1kh144** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Python Backend and Junior+ AI/LLM Engineer**  
+Сейчас прохожу интенсивный 13-недельный план по AI/LLM Engineering (DataCamp + LLM Zoomcamp + HF LLM Course + 3 production проекта).
 
-Here are some ideas to get you started:
+### Сейчас строю:
+- **Production RAG Chatbot** (FastAPI + Qdrant + RAGAS)
+- **Fine-tuned Medical LLM** на русском (Llama-3-8B + LoRA)
+- **Multi-Agent System** (LangGraph + MLflow + Grafana)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Стек
+`Django` • `FastAPI` • `PostgreSQL` • `LangChain` • `Qdrant` • `Groq` • `Llama-3-8B` • `vLLM` • `MLflow` • `Docker` • `GitHub Actions`
+
+### Сертификаты
+- DataCamp AI Fundamentals (Done -> https://www.datacamp.com/skill-verification/AIF0029503441545)
+- DataCamp Associate AI Engineer (в процессе)
+- DataCamp AI Engineer for Data Scientists (в процессе)
+
+📍 Ищу **Junior+ AI/LLM Engineer**
+
+[LinkedIn](soon) | [Telegram](soon) | [Habr Career](soon)
