@@ -5,7 +5,7 @@
 
 ### Сейчас строю:
 - **Production RAG Chatbot** (FastAPI + Qdrant + RAGAS)
-- **Fine-tuned Medical LLM** на русском (Llama-3-8B + LoRA)
+- **Fine-tuned Medical LLM** на русском (IlyaGusev/saiga_llama3_8b + LoRA)
 - **Multi-Agent System** (LangGraph + MLflow + Grafana)
 
 ### Стек
