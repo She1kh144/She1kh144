@@ -13,7 +13,7 @@
 
 ### Сертификаты
 - DataCamp AI Fundamentals (Done -> https://www.datacamp.com/skill-verification/AIF0029503441545)
-- DataCamp Associate AI Engineer (в процессе)
+- DataCamp Associate AI Engineer (Done -> https://www.datacamp.com/certificate/AIEDA0014672954783)
 - DataCamp AI Engineer for Data Scientists (в процессе)
 
 📍 Ищу **Junior+ AI/LLM Engineer**
