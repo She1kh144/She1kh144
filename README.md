@@ -6,7 +6,7 @@ I'm currently focused on AI engineering, especially LLMs, RAG, AI agents, and de
 
 ## Projects
 
-### 🩺 [Medical Agent](https://github.com/She1kh144/medical-agent)
+### [Medical Agent](https://github.com/She1kh144/medical-agent)
 
 An LLM agent for multi-step Russian-language medical questions, built on top of my Medical RAG system.
 
@@ -16,7 +16,7 @@ An LLM agent for multi-step Russian-language medical questions, built on top of 
 * Persistent execution traces and agent evaluation
 * 51/53 scenarios passed deterministic evaluation
 
-### 🔎 [Medical RAG](https://github.com/She1kh144/medical-rag)
+### [Medical RAG](https://github.com/She1kh144/medical-rag)
 
 A RAG system for answering Russian-language medical questions using official medication leaflets.
 
