@@ -30,7 +30,7 @@ A RAG system for answering Russian-language medical questions using official med
 
 ## Tech I'm working with
 
-`Python` • `Django` • `FastAPI` • `PyTorch` • `Transformers` • `PostgreSQL` • `LangChain` • `Qdrant` •  `Docker` • `RAG` • `LLM agents` • `Embeddings`
+`Python` • `Django` • `FastAPI` • `PyTorch` • `Transformers` • `PostgreSQL` • `LangChain` • `Qdrant` •  `Docker` • `RAG`
 
 ## Currently exploring
 
