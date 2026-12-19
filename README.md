@@ -1,8 +1,12 @@
 # Hi, I'm Parviz
 
-I'm a Master's student in Mathematics and Computer Science, with a Bachelor's degree in Applied Mathematics and Informatics.
+I'm a final-year Master's student in Mathematics and Computer Science with a Bachelor's degree in Applied Mathematics and Computer Science.
 
-I'm currently focused on AI engineering, especially LLMs, RAG, AI agents, and deep learning. I enjoy both building complete AI systems and understanding the fundamentals behind them.
+I'm passionate about machine learning and deep learning, especially large language models. I enjoy understanding how things work from first principles, implementing algorithms from scratch, running experiments and figuring out why models behave the way they do.
+
+My current interests include Transformer architectures, LLM pretraining, post-training and efficient inference.
+
+I'm open to ML engineering, AI engineering and research internship opportunities.
 
 ## Projects
 
@@ -10,36 +14,35 @@ I'm currently focused on AI engineering, especially LLMs, RAG, AI agents, and de
 
 An LLM agent for multi-step Russian-language medical questions, built on top of my Medical RAG system.
 
-* Custom function-calling agent loop with 4 tools
-* Medical retrieval and pharmacy inventory lookup
-* Deterministic safety guards and prompt-injection handling
-* Persistent execution traces and agent evaluation
-* 51/53 scenarios passed deterministic evaluation
+- Implemented a custom function-calling agent loop with four tools.
+- Built deterministic safety guards and prompt-injection handling.
+- Implemented execution tracing, fault injection and groundedness evaluation.
+- Passed 51/53 deterministic evaluation scenarios in the final recorded run.
 
 ### [Medical RAG](https://github.com/She1kh144/medical-rag)
 
 A RAG system for answering Russian-language medical questions using official medication leaflets.
 
-* Section-aware chunking and hypothetical-question enrichment
-* Multilingual E5 embeddings, pgvector retrieval, and BGE reranking
-* Evidence-grounded answers with citations
-* Evaluation suite with 112 questions
-* 91% top-3 retrieval · 95% answer accuracy · 97% judge correctness/faithfulness
+- Implemented section-aware chunking and hypothetical-question enrichment.
+- Combined multilingual E5 embeddings, pgvector retrieval and BGE reranking.
+- Built an evaluation pipeline covering 112 questions.
+- Achieved 91% top-3 retrieval and 95% keyword-and-citation evaluation accuracy.
 
 ## Tech I'm working with
 
-`Python` • `Django` • `FastAPI` • `PostgreSQL` • `LangChain` • `Qdrant` •  `Docker` • `RAG` • `LLM agents` • `Embeddings`
+`Python` • `Django` • `FastAPI` • `PyTorch` • `Transformers` • `PostgreSQL` • `LangChain` • `Qdrant` •  `Docker` • `RAG` • `LLM agents` • `Embeddings`
 
-## Currently learning
+## Currently exploring
 
-* Deep learning and neural networks from first principles
-* LLM internals and modern language-model architectures
-* Building and evaluating reliable LLM applications
+- Modern LLM architectures and attention mechanisms
+- Language model pretraining and post-training
+- Inference engines and inference optimization
+- Mathematical foundations of deep learning
 
 ## Certifications
 
-- DataCamp AI Fundamentals (Done -> https://www.datacamp.com/skill-verification/AIF0029503441545)
-- DataCamp Associate AI Engineer (Done -> https://www.datacamp.com/certificate/AIEDA0014672954783)
+- [DataCamp AI Fundamentals](https://www.datacamp.com/skill-verification/AIF0029503441545)
+- [DataCamp Associate AI Engineer](https://www.datacamp.com/certificate/AIEDA0014672954783)
 
 ## Contact
 
